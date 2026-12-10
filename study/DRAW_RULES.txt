@@ -1,0 +1,8 @@
+Task draw for the GATE study (record this in the preregistration)
+
+Benchmark: code-philia/WebTestPilot-benchmark, commit b3055bf7b119dae648f7cddc96973e0a4ee8bb97
+Eligible: tasks with 2 to 8 steps that have a bug script (bugs/<task>.js)
+Seed: 20261016 (Python random.Random), apps drawn in this order: BookStack pilot (5), Indico, Invoice Ninja, PrestaShop
+Per confirmatory app: first 10 drawn = confirmatory, next 3 = reserves
+A confirmatory task excluded in week 2 (stack fails, login fails, bug script inactive, visual-only assertions)
+is replaced by the first unused reserve of the same app, in the listed order.

@@ -1,0 +1,9 @@
+indico/favourite_conference
+indico/edit_meeting
+indico/favourite_lecture
+invoiceninja/create_product
+invoiceninja/view_invoice_details
+invoiceninja/recent_transactions_expenses
+prestashop/buyer_search_product
+prestashop/buyer_sort_products_by_name_a_to_z
+prestashop/seller_deliver_order

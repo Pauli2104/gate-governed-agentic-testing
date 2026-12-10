@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite it as below."
+title: "GATE: Governed Agentic Testing of New Features under Requirement Ambiguity (replication package)"
+type: dataset
+authors:
+  - family-names: "Otaño"
+    given-names: "Paula"
+    affiliation: "Systems Engineering Department, National Technological University FRC, Córdoba, Argentina"
+  - family-names: "Rodriguez Rivero"
+    given-names: "Cristian"
+    affiliation: "Mechatronic Department, Fontys University of Applied Sciences, Eindhoven, The Netherlands"
+    email: "c.rodriguezrivero@fontys.nl"
+version: "1.0.0"
+date-released: "2026-12-10"
+license: [MIT, CC-BY-4.0]
+keywords:
+  - software testing
+  - agentic AI
+  - LLM agents
+  - requirement ambiguity
+  - human-in-the-loop
+  - WebTestPilot

@@ -1,0 +1,8 @@
+# analysis
+numpy
+scipy
+openpyxl
+# harness (re-running the experiment; also needs the WebTestPilot clone)
+pyyaml
+playwright
+ollama

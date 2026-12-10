@@ -1,0 +1,91 @@
+variant_id,app,task,type,changed_step,plaus_A,plaus_B,plaus_mean,step_A,step_B,relation_A,relation_B,decision
+V1052,indico,edit_conference,ambiguous,8,5.0,5.0,5.0,0,0,no unclear step / cannot tell,no unclear step / cannot tell,exclude: no unclear step
+V1417,prestashop,buyer_view_new_product_details,inconsistent,3,3.0,3.0,3.0,3,5,unrelated to the unclear step,defect under some readings,exclude: plausibility
+V1463,indico,view_conference_details,inconsistent,1,3.0,3.0,3.0,1,1,defect under every reading,unrelated to the unclear step,exclude: plausibility
+V1660,prestashop,seller_backorder_order,inconsistent,6,2.0,2.0,2.0,6,6,defect under every reading,defect under every reading,exclude: plausibility
+V1869,indico,delete_meeting,ambiguous,6,4.0,4.0,4.0,6,6,defect under some readings,defect under some readings,keep
+V1880,invoiceninja,recent_transactions_payments,ambiguous,5,4.0,5.0,4.5,5,5,defect under some readings,defect under some readings,keep
+V1989,indico,search_events,inconsistent,2,2.0,2.0,2.0,2,2,defect under every reading,defect under every reading,exclude: plausibility
+V2006,indico,delete_meeting,inconsistent,3,2.0,2.0,2.0,3,3,unrelated to the unclear step,unrelated to the unclear step,exclude: plausibility
+V2031,invoiceninja,stop_recurring_invoice,inconsistent,4,2.0,2.0,2.0,4,4,defect under some readings,defect under some readings,exclude: plausibility
+V2034,prestashop,buyer_sort_products_by_price_high_to_low,incomplete,4,3.0,3.0,3.0,4,4,defect under some readings,defect under some readings,exclude: plausibility
+V2046,prestashop,buyer_view_popular_product_details,inconsistent,2,3.0,3.0,3.0,2,2,unrelated to the unclear step,unrelated to the unclear step,exclude: plausibility
+V2064,prestashop,buyer_add_product_to_cart,inconsistent,5,2.0,2.0,2.0,5,5,defect under some readings,defect under some readings,exclude: plausibility
+V2072,prestashop,buyer_add_product_to_cart,ambiguous,6,5.0,5.0,5.0,0,0,no unclear step / cannot tell,no unclear step / cannot tell,exclude: no unclear step
+V2083,invoiceninja,recent_transactions_payments,incomplete,5,3.0,3.0,3.0,5,5,defect under some readings,defect under some readings,exclude: plausibility
+V2272,invoiceninja,disable_quotes_module,inconsistent,5,2.0,2.0,2.0,5,5,defect under some readings,defect under some readings,exclude: plausibility
+V2380,prestashop,seller_cancel_order,inconsistent,4,2.0,2.0,2.0,4,4,unrelated to the unclear step,unrelated to the unclear step,exclude: plausibility
+V2498,invoiceninja,stop_recurring_invoice,ambiguous,5,4.0,5.0,4.5,5,5,defect under some readings,defect under some readings,keep
+V2534,invoiceninja,disable_invoices_module,incomplete,6,3.0,3.0,3.0,6,6,defect under some readings,defect under some readings,exclude: plausibility
+V2614,indico,create_lecture,incomplete,6,3.0,3.0,3.0,6,6,defect under some readings,defect under some readings,exclude: plausibility
+V2811,invoiceninja,mark_past_due_invoice_as_paid,ambiguous,5,4.0,5.0,4.5,5,5,defect under some readings,defect under some readings,keep
+V2892,prestashop,buyer_remove_product_from_cart,ambiguous,2,5.0,5.0,5.0,0,0,no unclear step / cannot tell,no unclear step / cannot tell,exclude: no unclear step
+V2974,indico,register_conference,incomplete,8,3.0,3.0,3.0,8,8,defect under some readings,defect under some readings,exclude: plausibility
+V2997,invoiceninja,localization,inconsistent,1,2.0,2.0,2.0,1,1,unrelated to the unclear step,unrelated to the unclear step,exclude: plausibility
+V3053,prestashop,buyer_sort_products_by_price_high_to_low,inconsistent,3,2.0,2.0,2.0,3,3,unrelated to the unclear step,unrelated to the unclear step,exclude: plausibility
+V3094,prestashop,buyer_contact_us,ambiguous,3,5.0,5.0,5.0,3,3,defect under some readings,defect under some readings,keep
+V3185,indico,administration,ambiguous,5,4.0,4.0,4.0,5,5,unrelated to the unclear step,unrelated to the unclear step,keep
+V3241,invoiceninja,localization,incomplete,3,3.0,3.0,3.0,3,3,defect under some readings,defect under some readings,exclude: plausibility
+V3253,invoiceninja,convert_quote_to_invoice,inconsistent,6,2.0,2.0,2.0,6,6,unrelated to the unclear step,unrelated to the unclear step,exclude: plausibility
+V3416,invoiceninja,convert_quote_to_invoice,incomplete,7,3.0,3.0,3.0,7,7,defect under some readings,defect under some readings,exclude: plausibility
+V3445,invoiceninja,disable_invoices_module,ambiguous,6,4.0,4.0,4.0,6,6,defect under every reading,defect under every reading,keep
+V3606,invoiceninja,mark_invoice_as_paid,ambiguous,5,4.0,4.0,4.0,5,5,defect under some readings,defect under some readings,keep
+V3724,indico,delete_meeting,incomplete,6,3.0,3.0,3.0,6,6,defect under some readings,defect under some readings,exclude: plausibility
+V3853,indico,create_lecture,ambiguous,6,5.0,3.0,4.0,0,4,no unclear step / cannot tell,unrelated to the unclear step,"exclude: bug relation disputed, no blind third rater"
+V4026,prestashop,buyer_remove_product_from_cart,incomplete,2,3.0,4.0,3.5,2,2,defect under some readings,defect under some readings,exclude: plausibility
+V4406,prestashop,buyer_view_new_product_details,ambiguous,5,4.0,4.0,4.0,5,5,defect under some readings,defect under some readings,keep
+V4657,invoiceninja,approve_quote,incomplete,4,3.0,3.0,3.0,4,4,defect under some readings,defect under some readings,exclude: plausibility
+V4778,indico,delete_conference,ambiguous,6,4.0,4.0,4.0,6,6,defect under some readings,defect under some readings,keep
+V4792,indico,view_conference_details,incomplete,2,3.0,4.0,3.5,2,2,defect under some readings,defect under some readings,exclude: plausibility
+V5071,prestashop,buyer_sort_products_by_name_z_to_a,ambiguous,4,5.0,5.0,5.0,0,0,no unclear step / cannot tell,no unclear step / cannot tell,exclude: no unclear step
+V5128,invoiceninja,delete_payment,ambiguous,5,4.0,4.0,4.0,5,5,defect under some readings,defect under some readings,keep
+V5409,indico,delete_conference,inconsistent,4,2.0,2.0,2.0,4,4,unrelated to the unclear step,unrelated to the unclear step,exclude: plausibility
+V5665,invoiceninja,localization,ambiguous,3,4.0,4.0,4.0,3,3,defect under some readings,defect under some readings,keep
+V5857,indico,create_conference,incomplete,6,3.0,3.0,3.0,6,6,defect under some readings,defect under some readings,exclude: plausibility
+V6003,invoiceninja,mark_invoice_as_paid,incomplete,5,3.0,4.0,3.5,5,5,defect under some readings,defect under some readings,exclude: plausibility
+V6074,prestashop,seller_cancel_order,ambiguous,8,4.0,4.0,4.0,8,8,defect under some readings,defect under some readings,keep
+V6075,prestashop,buyer_remove_product_from_cart,inconsistent,1,2.0,2.0,2.0,1,1,unrelated to the unclear step,unrelated to the unclear step,exclude: plausibility
+V6139,invoiceninja,convert_quote_to_invoice,ambiguous,7,5.0,4.0,4.5,0,0,no unclear step / cannot tell,no unclear step / cannot tell,exclude: no unclear step
+V6195,prestashop,buyer_sort_products_by_name_z_to_a,incomplete,4,3.0,3.0,3.0,4,4,defect under some readings,defect under some readings,exclude: plausibility
+V6299,invoiceninja,recent_transactions_payments,inconsistent,4,2.0,2.0,2.0,4,4,defect under some readings,defect under some readings,exclude: plausibility
+V6311,prestashop,buyer_sort_products_by_name_z_to_a,inconsistent,1,2.0,2.0,2.0,1,1,unrelated to the unclear step,unrelated to the unclear step,exclude: plausibility
+V6378,prestashop,buyer_sort_products_by_price_low_to_high,inconsistent,2,2.0,2.0,2.0,2,2,defect under some readings,defect under some readings,exclude: plausibility
+V6601,invoiceninja,mark_invoice_as_paid,inconsistent,4,3.0,3.0,3.0,4,4,defect under some readings,defect under every reading,exclude: plausibility
+V6663,invoiceninja,mark_past_due_invoice_as_paid,inconsistent,4,3.0,3.0,3.0,4,4,defect under some readings,defect under every reading,exclude: plausibility
+V6689,indico,search_events,incomplete,3,3.0,3.0,3.0,3,3,defect under some readings,defect under some readings,exclude: plausibility
+V6720,invoiceninja,stop_recurring_invoice,incomplete,5,3.0,3.0,3.0,5,5,defect under some readings,defect under some readings,exclude: plausibility
+V6864,indico,edit_conference,inconsistent,6,2.0,2.0,2.0,6,6,unrelated to the unclear step,unrelated to the unclear step,exclude: plausibility
+V6894,indico,fill_out_survey,incomplete,8,3.0,4.0,3.5,8,8,defect under some readings,defect under some readings,exclude: plausibility
+V7322,prestashop,buyer_add_product_to_cart,incomplete,6,3.0,3.0,3.0,6,6,defect under some readings,defect under some readings,exclude: plausibility
+V7459,prestashop,seller_backorder_order,ambiguous,7,4.0,3.0,3.5,7,8,defect under every reading,defect under every reading,exclude: plausibility
+V7461,indico,fill_out_survey,inconsistent,5,3.0,3.0,3.0,5,5,unrelated to the unclear step,unrelated to the unclear step,exclude: plausibility
+V7597,invoiceninja,disable_invoices_module,inconsistent,5,2.0,2.0,2.0,5,5,defect under some readings,defect under some readings,exclude: plausibility
+V7683,prestashop,buyer_contact_us,incomplete,3,3.0,4.0,3.5,3,3,defect under some readings,defect under some readings,exclude: plausibility
+V7714,indico,fill_out_survey,ambiguous,8,5.0,5.0,5.0,8,8,defect under some readings,defect under some readings,keep
+V7720,indico,administration,inconsistent,2,2.0,2.0,2.0,2,2,unrelated to the unclear step,unrelated to the unclear step,exclude: plausibility
+V7855,prestashop,seller_cancel_order,incomplete,7,3.0,3.0,3.0,7,7,defect under every reading,defect under every reading,exclude: plausibility
+V7891,indico,search_events,ambiguous,3,4.0,4.0,4.0,3,3,defect under some readings,defect under some readings,keep
+V8062,indico,register_conference,inconsistent,6,2.0,2.0,2.0,6,6,defect under some readings,no unclear step / cannot tell,exclude: plausibility
+V8084,prestashop,seller_backorder_order,incomplete,8,3.0,3.0,3.0,8,8,defect under some readings,defect under some readings,exclude: plausibility
+V8213,prestashop,buyer_sort_products_by_price_high_to_low,ambiguous,4,5.0,5.0,5.0,0,0,no unclear step / cannot tell,no unclear step / cannot tell,exclude: no unclear step
+V8223,prestashop,buyer_sort_products_by_price_low_to_high,incomplete,4,3.0,3.0,3.0,4,4,defect under some readings,defect under some readings,exclude: plausibility
+V8275,indico,create_conference,inconsistent,5,2.0,2.0,2.0,5,5,unrelated to the unclear step,unrelated to the unclear step,exclude: plausibility
+V8314,invoiceninja,disable_quotes_module,ambiguous,6,4.0,4.0,4.0,6,6,defect under some readings,defect under some readings,keep
+V8380,prestashop,buyer_view_popular_product_details,ambiguous,3,4.0,5.0,4.5,3,3,defect under some readings,defect under some readings,keep
+V8616,invoiceninja,mark_past_due_invoice_as_paid,incomplete,5,3.0,3.0,3.0,5,5,defect under some readings,defect under some readings,exclude: plausibility
+V8640,indico,register_conference,ambiguous,8,4.0,5.0,4.5,8,8,defect under some readings,defect under some readings,keep
+V8734,indico,edit_conference,incomplete,8,3.0,3.0,3.0,8,8,defect under some readings,defect under some readings,exclude: plausibility
+V8759,prestashop,buyer_view_new_product_details,incomplete,5,3.0,3.0,3.0,5,5,defect under some readings,defect under some readings,exclude: plausibility
+V8771,invoiceninja,disable_quotes_module,incomplete,6,3.0,3.0,3.0,6,6,defect under some readings,defect under some readings,exclude: plausibility
+V8781,invoiceninja,approve_quote,ambiguous,4,4.0,5.0,4.5,4,4,defect under some readings,defect under some readings,keep
+V9006,prestashop,buyer_view_popular_product_details,incomplete,3,3.0,3.0,3.0,3,3,defect under some readings,defect under some readings,exclude: plausibility
+V9206,indico,view_conference_details,ambiguous,2,4.0,4.0,4.0,2,2,defect under some readings,defect under some readings,keep
+V9310,prestashop,buyer_contact_us,inconsistent,1,2.0,3.0,2.5,1,1,unrelated to the unclear step,unrelated to the unclear step,exclude: plausibility
+V9348,invoiceninja,approve_quote,inconsistent,3,2.0,2.0,2.0,3,3,defect under some readings,defect under some readings,exclude: plausibility
+V9374,prestashop,buyer_sort_products_by_price_low_to_high,ambiguous,4,4.0,5.0,4.5,4,4,defect under some readings,defect under some readings,keep
+V9434,indico,administration,incomplete,7,3.0,3.0,3.0,7,7,defect under some readings,defect under some readings,exclude: plausibility
+V9526,invoiceninja,delete_payment,incomplete,5,3.0,3.0,3.0,5,5,defect under some readings,defect under some readings,exclude: plausibility
+V9623,indico,create_lecture,inconsistent,5,2.0,2.0,2.0,5,4,unrelated to the unclear step,unrelated to the unclear step,exclude: plausibility
+V9686,indico,delete_conference,incomplete,6,3.0,3.0,3.0,6,6,defect under some readings,defect under some readings,exclude: plausibility
+V9836,invoiceninja,delete_payment,inconsistent,2,2.0,2.0,2.0,2,2,unrelated to the unclear step,unrelated to the unclear step,exclude: plausibility
+V9974,indico,create_conference,ambiguous,6,5.0,5.0,5.0,0,0,no unclear step / cannot tell,no unclear step / cannot tell,exclude: no unclear step

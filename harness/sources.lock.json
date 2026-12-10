@@ -1,0 +1,9 @@
+{
+  "webtestpilot_commit": "26ed5ad8f4f4325bfb47c44e2c796ad2dd6cc559",
+  "benchmark_commit": "b3055bf7b119dae648f7cddc96973e0a4ee8bb97",
+  "agent_model": "qwen3:8b",
+  "agent_digest": "FILL IN: run  curl.exe http://localhost:11434/api/tags",
+  "aux_model": "mistral:7b-instruct-v0.3-q4_K_M",
+  "aux_digest": "sha256:6577803aa9a036369e481d648a2baebb381ebc6e897f2bb9a766a2aa7bfbc1cf",
+  "note": "aux_digest is the one Colab recorded for the variant drafts; check that your laptop shows the same"
+}

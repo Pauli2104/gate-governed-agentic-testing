@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-10-30T11:39:14+00:00",
+  "gate_sha256": "a71095da3eaabe6255a04dc6e0f260ac2efe276ebdd2474dcf9e457c0612aad9",
+  "prompts_sha256": "125c130aec427294e6167d3e0c736959a388236dc6fa941def285346d433b6f9",
+  "agent_model": "qwen3:8b",
+  "agent_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "aux_model": "qwen3:8b",
+  "aux_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "benchmark_commit": "b3055bf7b119dae648f7cddc96973e0a4ee8bb97"
+}

@@ -1,0 +1,8 @@
+The data in this repository (data/, study/, validation/, and the CSV/JSON
+outputs in analysis/) are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Copyright (c) 2026 Paula Otaño and Cristian Rodriguez Rivero
+
+The requirements and bug descriptions are derived from the WebTestPilot
+benchmark (https://github.com/code-philia/WebTestPilot-benchmark, CC BY 4.0).

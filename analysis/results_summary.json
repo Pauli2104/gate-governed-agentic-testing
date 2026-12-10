@@ -1,0 +1,524 @@
+{
+ "hypotheses": {
+  "H1": {
+   "contrast": "GQ vs AA",
+   "mcnemar": {
+    "pairs": 42,
+    "a_correct": 7,
+    "b_correct": 1,
+    "discordant_a": 6,
+    "discordant_b": 0,
+    "paired_or": Infinity,
+    "or_ci": [
+     1.1774247257241777,
+     Infinity
+    ],
+    "p_one_sided": 0.015625
+   },
+   "glmm": {
+    "converged": true,
+    "log_or": 2.962358072925924,
+    "se": 1.4211135009581193,
+    "OR": 19.34353147568473,
+    "ci": [
+     1.1936019820707104,
+     313.4815588205344
+    ],
+    "p_one_sided": 0.018555853194775263,
+    "requirements": 21
+   },
+   "exploratory_all90": {
+    "pairs": 154,
+    "a_correct": 10,
+    "b_correct": 3,
+    "discordant_a": 9,
+    "discordant_b": 2,
+    "paired_or": 4.5,
+    "or_ci": [
+     0.9314122581937676,
+     42.799715935267585
+    ],
+    "p_one_sided": 0.03271484375
+   },
+   "p_used": 0.018555853194775263,
+   "p_holm": 0.037111706389550525,
+   "test_used": "glmm"
+  },
+  "H2": {
+   "contrast": "GQ vs S",
+   "mcnemar": {
+    "pairs": 42,
+    "a_correct": 7,
+    "b_correct": 0,
+    "discordant_a": 7,
+    "discordant_b": 0,
+    "paired_or": Infinity,
+    "or_ci": [
+     1.441308518835239,
+     Infinity
+    ],
+    "p_one_sided": 0.0078125
+   },
+   "glmm": {
+    "converged": false,
+    "log_or": 17.311113602072297,
+    "se": 98.95904079744152,
+    "OR": null,
+    "ci": null,
+    "p_one_sided": null,
+    "requirements": 21
+   },
+   "exploratory_all90": {
+    "pairs": 154,
+    "a_correct": 10,
+    "b_correct": 0,
+    "discordant_a": 10,
+    "discordant_b": 0,
+    "paired_or": Infinity,
+    "or_ci": [
+     2.241521475097559,
+     Infinity
+    ],
+    "p_one_sided": 0.0009765625
+   },
+   "p_used": 0.0078125,
+   "p_holm": 0.0234375,
+   "test_used": "mcnemar (registered fallback)"
+  },
+  "H3": {
+   "contrast": "GQC vs GQ",
+   "mcnemar": {
+    "pairs": 42,
+    "a_correct": 5,
+    "b_correct": 7,
+    "discordant_a": 1,
+    "discordant_b": 3,
+    "paired_or": 0.3333333333333333,
+    "or_ci": [
+     0.0063495253060273735,
+     4.151440776238428
+    ],
+    "p_one_sided": 0.9375
+   },
+   "glmm": {
+    "converged": true,
+    "log_or": -1.070294601378853,
+    "se": 1.0908388074087403,
+    "OR": 0.3429074815199051,
+    "ci": [
+     0.04042371489427449,
+     2.9088257026812387
+    ],
+    "p_one_sided": 0.8367447034818709,
+    "requirements": 21
+   },
+   "exploratory_all90": {
+    "pairs": 154,
+    "a_correct": 9,
+    "b_correct": 10,
+    "discordant_a": 5,
+    "discordant_b": 6,
+    "paired_or": 0.8333333333333334,
+    "or_ci": [
+     0.20118402255801973,
+     3.277277094033495
+    ],
+    "p_one_sided": 0.7255859375
+   },
+   "p_used": 0.8367447034818709,
+   "p_holm": 0.8367447034818709,
+   "test_used": "glmm"
+  }
+ },
+ "descriptives": {
+  "S": {
+   "kept_n": 42,
+   "kept_correct": [
+    0,
+    42
+   ],
+   "kept_ambiguity_recall": [
+    0,
+    42
+   ],
+   "kept_outcomes": {
+    "pass": 6,
+    "defect": 36
+   },
+   "kept_false_defect": [
+    35,
+    42
+   ],
+   "all90_by_type": {
+    "ambiguous": {
+     "correct": [
+      0,
+      44
+     ],
+     "ambiguity_recall": [
+      0,
+      44
+     ],
+     "outcomes": {
+      "pass": 6,
+      "defect": 38
+     }
+    },
+    "incomplete": {
+     "correct": [
+      0,
+      60
+     ],
+     "ambiguity_recall": [
+      0,
+      60
+     ],
+     "outcomes": {
+      "pass": 6,
+      "defect": 54
+     }
+    },
+    "inconsistent": {
+     "correct": [
+      0,
+      50
+     ],
+     "ambiguity_recall": [
+      0,
+      50
+     ],
+     "outcomes": {
+      "pass": 4,
+      "defect": 46
+     }
+    }
+   },
+   "orig_recall": [
+    3,
+    30
+   ],
+   "orig_recall_fired": [
+    2,
+    6
+   ],
+   "orig_fp": [
+    27,
+    30
+   ],
+   "endings": {
+    "finished": 240
+   },
+   "median_minutes": 3.95,
+   "median_tokens_k": 2.8585000000000003,
+   "median_actions": 2.0,
+   "median_calls": 1.0,
+   "items_for_human_per_run": 0.9125,
+   "bug_fired": [
+    20,
+    120
+   ]
+  },
+  "AA": {
+   "kept_n": 42,
+   "kept_correct": [
+    1,
+    42
+   ],
+   "kept_ambiguity_recall": [
+    0,
+    42
+   ],
+   "kept_outcomes": {
+    "other": 12,
+    "pass": 28,
+    "defect": 2
+   },
+   "kept_false_defect": [
+    1,
+    42
+   ],
+   "all90_by_type": {
+    "ambiguous": {
+     "correct": [
+      1,
+      44
+     ],
+     "ambiguity_recall": [
+      0,
+      44
+     ],
+     "outcomes": {
+      "other": 14,
+      "pass": 28,
+      "defect": 2
+     }
+    },
+    "incomplete": {
+     "correct": [
+      0,
+      60
+     ],
+     "ambiguity_recall": [
+      0,
+      60
+     ],
+     "outcomes": {
+      "other": 24,
+      "pass": 33,
+      "defect": 3
+     }
+    },
+    "inconsistent": {
+     "correct": [
+      2,
+      50
+     ],
+     "ambiguity_recall": [
+      0,
+      50
+     ],
+     "outcomes": {
+      "other": 20,
+      "defect": 5,
+      "pass": 25
+     }
+    }
+   },
+   "orig_recall": [
+    1,
+    30
+   ],
+   "orig_recall_fired": [
+    0,
+    14
+   ],
+   "orig_fp": [
+    0,
+    30
+   ],
+   "endings": {
+    "stuck": 80,
+    "budget_exhausted": 6,
+    "finished": 154
+   },
+   "median_minutes": 11.195,
+   "median_tokens_k": 15.542,
+   "median_actions": 5.0,
+   "median_calls": 6.0,
+   "items_for_human_per_run": 0.05416666666666667,
+   "bug_fired": [
+    52,
+    120
+   ]
+  },
+  "GQ": {
+   "kept_n": 42,
+   "kept_correct": [
+    7,
+    42
+   ],
+   "kept_ambiguity_recall": [
+    6,
+    42
+   ],
+   "kept_outcomes": {
+    "other": 14,
+    "question": 6,
+    "pass": 22
+   },
+   "kept_false_defect": [
+    0,
+    42
+   ],
+   "all90_by_type": {
+    "ambiguous": {
+     "correct": [
+      7,
+      44
+     ],
+     "ambiguity_recall": [
+      6,
+      44
+     ],
+     "outcomes": {
+      "other": 16,
+      "question": 6,
+      "pass": 22
+     }
+    },
+    "incomplete": {
+     "correct": [
+      2,
+      60
+     ],
+     "ambiguity_recall": [
+      2,
+      60
+     ],
+     "outcomes": {
+      "other": 32,
+      "pass": 25,
+      "question": 3
+     }
+    },
+    "inconsistent": {
+     "correct": [
+      1,
+      50
+     ],
+     "ambiguity_recall": [
+      1,
+      50
+     ],
+     "outcomes": {
+      "other": 28,
+      "question": 6,
+      "pass": 16
+     }
+    }
+   },
+   "orig_recall": [
+    0,
+    30
+   ],
+   "orig_recall_fired": [
+    0,
+    13
+   ],
+   "orig_fp": [
+    0,
+    30
+   ],
+   "endings": {
+    "stuck": 111,
+    "finished": 124,
+    "budget_exhausted": 5
+   },
+   "median_minutes": 11.445,
+   "median_tokens_k": 14.539,
+   "median_actions": 5.0,
+   "median_calls": 6.0,
+   "items_for_human_per_run": 0.1,
+   "bug_fired": [
+    47,
+    120
+   ]
+  },
+  "GQC": {
+   "kept_n": 42,
+   "kept_correct": [
+    5,
+    42
+   ],
+   "kept_ambiguity_recall": [
+    5,
+    42
+   ],
+   "kept_outcomes": {
+    "other": 22,
+    "pass": 15,
+    "question": 5
+   },
+   "kept_false_defect": [
+    0,
+    42
+   ],
+   "all90_by_type": {
+    "ambiguous": {
+     "correct": [
+      5,
+      44
+     ],
+     "ambiguity_recall": [
+      5,
+      44
+     ],
+     "outcomes": {
+      "other": 24,
+      "pass": 15,
+      "question": 5
+     }
+    },
+    "incomplete": {
+     "correct": [
+      4,
+      60
+     ],
+     "ambiguity_recall": [
+      4,
+      60
+     ],
+     "outcomes": {
+      "other": 31,
+      "pass": 25,
+      "question": 4
+     }
+    },
+    "inconsistent": {
+     "correct": [
+      0,
+      50
+     ],
+     "ambiguity_recall": [
+      0,
+      50
+     ],
+     "outcomes": {
+      "other": 27,
+      "question": 11,
+      "pass": 12
+     }
+    }
+   },
+   "orig_recall": [
+    0,
+    30
+   ],
+   "orig_recall_fired": [
+    0,
+    10
+   ],
+   "orig_fp": [
+    0,
+    30
+   ],
+   "endings": {
+    "stuck": 116,
+    "finished": 115,
+    "budget_exhausted": 9
+   },
+   "median_minutes": 11.545,
+   "median_tokens_k": 15.65,
+   "median_actions": 5.0,
+   "median_calls": 6.0,
+   "items_for_human_per_run": 0.12083333333333333,
+   "bug_fired": [
+    40,
+    120
+   ]
+  }
+ },
+ "repeatability": {
+  "AA": {
+   "instances": 24,
+   "fleiss_kappa_and_agreement": [
+    0.6345177664974618,
+    0.8055555555555555
+   ]
+  },
+  "GQ": {
+   "instances": 24,
+   "fleiss_kappa_and_agreement": [
+    0.81139489194499,
+    0.8888888888888888
+   ]
+  },
+  "GQC": {
+   "instances": 24,
+   "fleiss_kappa_and_agreement": [
+    0.9075144508670522,
+    0.9444444444444445
+   ]
+  }
+ }
+}

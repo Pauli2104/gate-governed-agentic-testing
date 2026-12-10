@@ -1,0 +1,5 @@
+bookstack/count_recently_created_shelves
+bookstack/settings
+bookstack/recently_viewed_page_template
+bookstack/delete_book
+bookstack/update_book
